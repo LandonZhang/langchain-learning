@@ -1,0 +1,9 @@
+[project]
+name = "todo-cli"
+version = "1.2.0"
+description = "一个把待办事项保存在本地 JSON 文件中的命令行工具"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+todo = "todo.cli:main"

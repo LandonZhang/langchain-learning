@@ -1,0 +1,31 @@
+# Python 环境和缓存
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# 本地凭据；允许提交环境配置示例
+.env
+.env.*
+!.env.example
+/agent_workspace/config/credentials.json
+
+# 本地工具链接；.agents/ 和 skills-lock.json 保留在仓库中
+/.claude/
+
+# 数据库和 LangGraph 服务运行状态
+/data/*.sqlite
+/data/*.sqlite-*
+.langgraph_api/
+/async_subagents_demo/server.log
+/agent_server_demo/langgraph_dev.log
+
+# 临时操作文件
+/tmp/
+
+# 操作系统杂项
+.DS_Store
+Thumbs.db
+Desktop.ini
